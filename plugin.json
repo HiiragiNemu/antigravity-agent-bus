@@ -1,0 +1,11 @@
+{
+  "name": "agent-bus",
+  "displayName": "Cross-Window Agent Bus",
+  "version": "1.0.0",
+  "description": "Local cross-window message bus, shared project whiteboard, and zero-CPU auto-wakeup watcher for coordinating multiple Antigravity conversation windows.",
+  "suggestedPrompts": [
+    "Register this window on the Agent Bus and list active peers",
+    "Send a message to another conversation window and wait for its reply",
+    "Listen on the Agent Bus inbox for incoming messages from other windows"
+  ]
+}
